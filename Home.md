@@ -16,7 +16,7 @@ class Score
 }
 ```
 ## Conventions
-- No ```class``` or ```fields``` modifiers needed
+- No ```class``` or ```fields``` related access modifiers required. Keep things simple and write less.
 - Don't put ```component``` prefix at the end.
 ## Attributes
 - If no context-attribute specified, default (first one in settings) context will be chosen
