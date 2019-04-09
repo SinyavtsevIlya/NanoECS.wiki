@@ -15,8 +15,8 @@ class Score
     int value;
 }
 ```
-## Conventions
-- No ```class``` or ```fields``` related access modifiers required. Keep things simple and write less.
+## Limitations and Conventions
+- Properties are not allowed, use fields instead. 
 - Don't put ```component``` prefix at the end.
 ## Attributes
 - If no context-attribute specified, default (first one in settings) context will be chosen
